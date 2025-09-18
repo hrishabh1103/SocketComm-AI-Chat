@@ -5,7 +5,7 @@ import { ChatMessage } from './components/ChatMessage';
 import { ChatInput } from './components/ChatInput';
 import { useSocket } from './hooks/useSocket';
 import { User } from './types';
-
+// Kya karna hai yahan par bata ....?
 function App() {
   const [darkMode, setDarkMode] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
