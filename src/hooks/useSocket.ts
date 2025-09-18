@@ -46,6 +46,8 @@ export const useSocket = (serverUrl?: string) => {
       console.log('Received message:', data);
       
       // Parse different message types
+      // ye bhi dekhle yahan saare same aa rhe hain 
+      
       let messageType: 'user' | 'system' | 'file' = 'user';
       let sender = 'Unknown';
       let content = data;
